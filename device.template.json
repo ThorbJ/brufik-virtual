@@ -11,8 +11,8 @@
   "runtime": { "interfaceVersion": 3, "module": "firmware/brufik.mjs", "memoryMB": 512, "threads": 28, "virtualTime": true },
   "channels": { "in": ["mic", "camera", "hostRx", "hostPresent"], "out": ["screen", "servo", "speaker", "hostTx", "log"] },
   "screen": {
-    "node": "lcd",
-    "face": { "path": [], "primitive": 3 },
+    "node": "display",
+    "face": { "path": [0], "primitive": 0 },
     "panel": { "width": 240, "height": 284, "format": "rgb565" },
     "rotateCW": 270,
     "flipY": true,
