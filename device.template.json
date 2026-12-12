@@ -12,7 +12,7 @@
   "channels": { "in": ["mic", "camera", "hostRx", "hostPresent"], "out": ["screen", "servo", "speaker", "hostTx", "log"] },
   "screen": {
     "node": "lcd",
-    "face": { "path": [0, 17, 0], "primitive": 0 },
+    "face": { "path": [], "primitive": 3 },
     "panel": { "width": 240, "height": 284, "format": "rgb565" },
     "rotateCW": 270,
     "flipY": true,

@@ -14,13 +14,16 @@ import { brufikPackage } from './lib/package.mjs';
 
 const { description: d } = await brufikPackage();
 
-/** The Kit model loaded as a page loads it, minus its JPEG textures (Node has no image decoder; they play no part here). */
+/** The Kit model loaded as a page loads it, minus its textures (Node has no image decoder; they play no part here). */
 async function loadKit() {
   const bytes = await kitModel();
   const json = glbJson(bytes);
   const jl = new DataView(bytes.buffer, bytes.byteOffset).getUint32(12, true);
   delete json.textures; delete json.images; delete json.samplers;
-  for (const m of json.materials ?? []) delete m.pbrMetallicRoughness?.baseColorTexture;
+  for (const m of json.materials ?? []) {
+    delete m.pbrMetallicRoughness?.baseColorTexture; delete m.pbrMetallicRoughness?.metallicRoughnessTexture;
+    delete m.normalTexture; delete m.occlusionTexture; delete m.emissiveTexture;
+  }
   const jb = new TextEncoder().encode(JSON.stringify(json));
   const pad = (jb.length + 3) & ~3;
   const bin = bytes.subarray(20 + jl);
