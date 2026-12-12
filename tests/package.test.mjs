@@ -23,7 +23,8 @@ test('the package passes the device description validator and its files match th
 test('every node the description names is in the current Brufik Kit model, and the screen face is a textured mesh there', async () => {
   const { description } = await brufikPackage();
   assert.equal(description.formatVersion, 2);
-  assert.deepEqual(description.screen.face, { path: [0, 17, 0], primitive: 0 }); // lcd → lcd-module → child 17 → the face mesh
+  assert.equal(description.screen.node, 'display'); // the screen part's display node, kept by name through Kit model rebuilds
+  assert.deepEqual(description.screen.face, { path: [0], primitive: 0 }); // its one child: the textured face mesh
   assert.deepEqual(checkNodesInModel(description, await kitModel()), []);
 });
 

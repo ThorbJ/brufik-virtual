@@ -14,9 +14,8 @@
     "node": "display",
     "face": { "path": [0], "primitive": 0 },
     "panel": { "width": 240, "height": 284, "format": "rgb565" },
-    "rotateCW": 270,
-    "flipY": true,
-    "area": { "x": 0, "y": 0.015327, "width": 1, "height": 0.969345 },
+    "rotateCW": 180,
+    "area": { "x": 0, "y": 0, "width": 1, "height": 1 },
     "background": "#000000"
   },
   "servos": [

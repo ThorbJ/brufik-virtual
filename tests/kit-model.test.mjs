@@ -40,7 +40,8 @@ async function loadKit() {
 
 test('the panel picture shows upright on the screen face seen from the front', async () => {
   const { model, nodes } = await loadKit();
-  // rotateCW 270 (upstream setRotation(3)): the panel's top-right corner is the top-left of the picture people see.
+  // Upstream setRotation(3) turns the panel 270° clockwise for people; the display face's u runs down and its v runs to the
+  // viewer's left, so the texture is the panel turned 180° (rotateCW 180): the panel's top-right corner shows top-left.
   const { width, height } = d.screen.panel;
   const pixels = new Uint16Array(width * height);
   for (let y = 0; y < 40; y++) for (let x = width - 40; x < width; x++) pixels[y * width + x] = 0xf800; // red
@@ -60,9 +61,9 @@ test('the panel picture shows upright on the screen face seen from the front', a
     const ty = Math.min(image.height - 1, Math.floor(hit.uv.y * image.height)); // flipY = false: v = 0 is the first row
     return [...image.data.subarray((ty * image.width + tx) * 4, (ty * image.width + tx) * 4 + 3)];
   };
-  assert.deepEqual(colourAt(16, 94), [255, 0, 0], 'top-left as seen from the front is red');
-  assert.deepEqual(colourAt(-16, 94), [0, 0, 0], 'top-right is not');
-  assert.deepEqual(colourAt(16, 68), [0, 0, 0], 'bottom-left is not');
+  assert.deepEqual(colourAt(15, 90), [255, 0, 0], 'top-left as seen from the front is red');
+  assert.deepEqual(colourAt(-15, 90), [0, 0, 0], 'top-right is not');
+  assert.deepEqual(colourAt(15, 66), [0, 0, 0], 'bottom-left is not');
 });
 
 test('the head tilt rides on the head turn: servo Y on servo X, about the 9 g servo shaft, 110° (Y_MAX) looks up', async () => {
