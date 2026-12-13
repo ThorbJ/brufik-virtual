@@ -61,9 +61,9 @@ test('the panel picture shows upright on the screen face seen from the front', a
     const ty = Math.min(image.height - 1, Math.floor(hit.uv.y * image.height)); // flipY = false: v = 0 is the first row
     return [...image.data.subarray((ty * image.width + tx) * 4, (ty * image.width + tx) * 4 + 3)];
   };
-  assert.deepEqual(colourAt(15, 90), [255, 0, 0], 'top-left as seen from the front is red');
-  assert.deepEqual(colourAt(-15, 90), [0, 0, 0], 'top-right is not');
-  assert.deepEqual(colourAt(15, 66), [0, 0, 0], 'bottom-left is not');
+  assert.deepEqual(colourAt(15, 93), [255, 0, 0], 'top-left as seen from the front is red');
+  assert.deepEqual(colourAt(-15, 93), [0, 0, 0], 'top-right is not');
+  assert.deepEqual(colourAt(15, 69), [0, 0, 0], 'bottom-left is not');
 });
 
 test('the head tilt rides on the head turn: servo Y on servo X, about the 9 g servo shaft, 110° (Y_MAX) looks up', async () => {
