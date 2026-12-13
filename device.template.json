@@ -1,7 +1,7 @@
 {
   "formatVersion": 2,
   "device": { "id": "brufik" },
-  "appliesTo": { "kit": "kit_brufik_v2", "options": [] },
+  "appliesTo": { "kit": "brufik-v2", "options": [] },
   "firmware": {
     "version": "<hardware/VERSION of the upstream commit, filled in by build.mjs>",
     "upstream": { "repo": "https://github.com/ai-maker-lab/OpenDeskBotV2", "commit": "<upstream.lock.json, filled in by build.mjs>" },

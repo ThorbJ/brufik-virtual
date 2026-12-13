@@ -31,7 +31,7 @@ test('every node the description names is in the current Brufik Kit model, and t
 test('the description names the pinned upstream firmware, this repository and the licence', async () => {
   const { description: d } = await brufikPackage();
   assert.equal(d.device.id, 'brufik');
-  assert.deepEqual(d.appliesTo, { kit: 'kit_brufik_v2', options: [] });
+  assert.deepEqual(d.appliesTo, { kit: 'brufik-v2', options: [] });
   assert.deepEqual(d.firmware.upstream, { repo: lock.sources.OpenDeskBotV2.url, commit: lock.sources.OpenDeskBotV2.commit });
   assert.equal(d.firmware.version, '0.0.59');
   assert.equal(d.firmware.virtualDevice.repo, 'https://github.com/ThorbJ/brufik-virtual');
