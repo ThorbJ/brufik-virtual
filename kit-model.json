@@ -1,7 +1,7 @@
 {
-  "comment": "The Kit model the device description's node names refer to: the Brufik V2 Kit model the Project library builds (thorb-projects projects/brufik/kits/brufik-v2, model.json glb), served from the project bucket once that commit is published (2,163,380 bytes). kit-model.mjs downloads it once into .cache/ and checks the sha256. When the Kit model is rebuilt, update url, size and sha256 here and rebuild the package (npm run package checks the nodes).",
+  "comment": "The Kit model the device description's node names refer to: the Brufik V2 Kit model the Project library builds (thorb-projects projects/brufik/kits/brufik-v2, model.json glb), served from the project bucket once that commit is published (2,599,812 bytes). kit-model.mjs downloads it once into .cache/ and checks the sha256. When the Kit model is rebuilt, update url, size and sha256 here and rebuild the package (npm run package checks the nodes).",
   "kit": "brufik-v2",
-  "url": "https://projects.thorb.com/files/eadb4c219f4dc6a93a6ca123dad12e141ebaf8651ec57ed51b6d32a1dbfe6a0c.glb",
-  "size": 2163380,
-  "sha256": "eadb4c219f4dc6a93a6ca123dad12e141ebaf8651ec57ed51b6d32a1dbfe6a0c"
+  "url": "https://projects.thorb.com/files/e01a71d3336aef026a24d2a9b4d9605ff05deca1db0d5b8a0edf41fc83e97d69.glb",
+  "size": 2599812,
+  "sha256": "e01a71d3336aef026a24d2a9b4d9605ff05deca1db0d5b8a0edf41fc83e97d69"
 }

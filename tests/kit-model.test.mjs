@@ -40,8 +40,9 @@ async function loadKit() {
 
 test('the panel picture shows upright on the screen face seen from the front', async () => {
   const { model, nodes } = await loadKit();
-  // Upstream setRotation(3) turns the panel 270° clockwise for people; the display face's u runs down and its v runs to the
-  // viewer's left, so the texture is the panel turned 180° (rotateCW 180): the panel's top-right corner shows top-left.
+  // Upstream setRotation(3) turns the panel 270° clockwise for people; the display face's u runs up and its v runs to the
+  // viewer's right (the screen sits turned 180° as the author built it), so the texture is the panel as it is (rotateCW 0):
+  // the panel's top-right corner shows top-left.
   const { width, height } = d.screen.panel;
   const pixels = new Uint16Array(width * height);
   for (let y = 0; y < 40; y++) for (let x = width - 40; x < width; x++) pixels[y * width + x] = 0xf800; // red

@@ -14,7 +14,7 @@
     "node": "display",
     "face": { "path": [0], "primitive": 0 },
     "panel": { "width": 240, "height": 284, "format": "rgb565" },
-    "rotateCW": 180,
+    "rotateCW": 0,
     "area": { "x": 0, "y": 0, "width": 1, "height": 1 },
     "background": "#000000"
   },
